@@ -127,3 +127,22 @@ Meilleurs / pires posts, vote du 11/11, effet des CTA binaires : impossibles à 
 - Relevé manuel d'Annie dans TikTok le 23/11 : 10 abonnés, 98 J'aime au total (contre 7 abonnés et 51 J'aime relevés par Metricool le 22-23/10).
   Soit +3 abonnés et environ +47 J'aime en un mois : le rythme reste très loin de l'objectif de 5 000 fin décembre.
 - 23/11 : Annie a tourné à l'avance les 4 vidéos face caméra (Occupé ou utile, Le vote se termine, Ton dernier rendez-vous, Personne ne le fera). Les deux de réserve peuvent sortir le samedi, créneau vide.
+
+## Retour d'expérience semaine 7 (23-29 novembre) — bilan du 30 novembre
+SYNCHRONISATION RÉTABLIE : Metricool remonte de nouveau les vues, J'aime, partages et commentaires (19 posts de novembre sur 20 ; 27/11 pas encore remonté).
+Portée et taux de visionnage toujours vides (compte personnel).
+Semaine (4 posts remontés, 23-26/11) : 1 689 vues (422 par post), 5 J'aime, 3 partages, 0 commentaire. Abonnés : 10 au 26/11 (même chiffre que le relevé manuel du 23/11).
+Meilleur : « C'est la dose qui fait le poison » (447). Pire : « Un dirigeant, ça gère seul ? » (379). Écart très faible : chaque post plafonne vers 400-480 vues.
+Novembre (19 posts) : 8 268 vues (459 par post hors anomalie, contre 213 en octobre), 43 J'aime, 13 partages, 2 commentaires.
+Top 3 de novembre : « Un vrai patron ne s'arrête jamais ? » (762 vues, 2 commentaires, les seuls du mois), « Urgent ou important » (567, 6 J'aime, 2 partages),
+« Fermer ta journée » (476, 6 J'aime). Échecs : « Dormir moins » (11 vues : anomalie de diffusion à vérifier dans TikTok), « Voleurs d'énergie » (386),
+vote du 11/11 (408 vues, 0 J'aime, 0 commentaire).
+- Leçon : la régularité a doublé les vues par post, mais sans effet sur les abonnés (+3 en un mois). Les CTA binaires ne font pas commenter (2 commentaires sur 19 posts).
+  Seule l'accroche « idée reçue provocante + chiffre fort sur le dirigeant » sort du plafond : la décliner (9/12 « Un vrai patron ne décroche jamais ? »).
+  L'objectif de 5 000 abonnés fin décembre est hors d'atteinte au rythme actuel : il faudrait face caméra régulier, tendances, collaborations ou promotion.
+
+## Lot du 30 novembre — planning 9-15/12 (forfait gratuit : 6 posts déjà programmés en décembre, 11/20 avec ce lot)
+- Brouillons : 9/12 vrai-patron-ne-decroche-jamais (marine, Dose de réalité), 10/12 telephone-le-soir (sauge, Énergie, option 1 du vote du 3/12),
+  11/12 3-indices (crème, Coulisses, teasing), 14/12 regle-1-3-5 (marine, Juste dose), 15/12 ta-semaine-en-15-minutes (sauge, Juste dose, option 2 du vote).
+- Rotation après 7/12 sauge et 8/12 crème : marine, sauge, crème, marine, sauge.
+- SI L'OPTION 2 GAGNE LE VOTE DU 3/12 : échanger les dates de 10/12 et 15/12 (deux sauges, la rotation tient) et adapter les légendes (« Le sujet du vote de jeudi dernier » / « L'autre sujet du vote »).

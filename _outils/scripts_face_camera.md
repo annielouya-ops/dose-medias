@@ -103,3 +103,15 @@ Scripts non archivés dans ce dépôt (rédigés dans une session précédente).
 - Accroche : « "Si je ne le fais pas, personne ne le fera." Tu connais cette phrase ? »
 - Corps : « Parfois, c'est vrai. Mais souvent, c'est que personne n'a jamais eu l'occasion d'essayer. Cette semaine, laisse quelqu'un le faire à sa façon. »
 - Fin : « Tu l'as déjà dite cette semaine ? Oui ou non. »
+
+## Semaine 9 — à tourner d'ici samedi 12/12, publier dimanche 13/12 (rédigés le 30/11)
+Rappel : 2 vidéos de réserve déjà tournées le 23/11 (« Ton dernier rendez-vous », « Personne ne le fera ») peuvent remplacer ces scripts.
+### Dim 13 · 10 h · Énergie du dirigeant — « 21 h »
+- Accroche : « Le réglage de 3 secondes qui protège ta soirée. »
+- Corps : « Ce soir, à 21 h, mets ton téléphone en "Ne pas déranger". Le message de 22 h peut presque toujours attendre 8 h. Toi, tu as besoin de ta soirée. »
+- Fin : « Tu le règles ce soir ? Oui ou non. »
+
+### Dim 13 · 18 h · Dose de réalité — « Je décrocherai à Noël »
+- Accroche : « "Je décrocherai à Noël." Tu te l'étais déjà promis l'an dernier ? »
+- Corps : « Décrocher, ça ne s'improvise pas le 24 au soir. Cette semaine, choisis qui répond à ta place et préviens tes clients. Sinon, ton ordi part en vacances avec toi. »
+- Fin : « Cette année, ton ordi reste à la maison ? Oui ou non. »
