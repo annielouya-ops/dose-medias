@@ -146,3 +146,4 @@ vote du 11/11 (408 vues, 0 J'aime, 0 commentaire).
   11/12 3-indices (crème, Coulisses, teasing), 14/12 regle-1-3-5 (marine, Juste dose), 15/12 ta-semaine-en-15-minutes (sauge, Juste dose, option 2 du vote).
 - Rotation après 7/12 sauge et 8/12 crème : marine, sauge, crème, marine, sauge.
 - SI L'OPTION 2 GAGNE LE VOTE DU 3/12 : échanger les dates de 10/12 et 15/12 (deux sauges, la rotation tient) et adapter les légendes (« Le sujet du vote de jeudi dernier » / « L'autre sujet du vote »).
+- 1er/12 : Annie a validé. Les 5 posts (9-15/12) sont passés en programmé (draft false).
