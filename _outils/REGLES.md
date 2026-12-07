@@ -165,3 +165,4 @@ Les vidéos face caméra du dimanche n'apparaissent toujours pas dans Metricool 
 - Rotation après 14/12 marine et 15/12 sauge : crème, marine, sauge, crème, marine.
 - LE SUJET GAGNANT DU VOTE DU 21/12 DOIT SORTIR LA PREMIÈRE SEMAINE DE JANVIER (promis sur le visuel). Reste 4 publications en décembre pour 23-31/12.
 - 7/12 : Annie a validé. Les 5 posts (16-22/12) sont passés en programmé (draft false).
+- Résumé mensuel Metricool de novembre (e-mail du 3/12, transmis par Annie le 7/12) : 10 abonnés (+42,86 %, soit +3), 8 678 impressions (+85,74 % sur octobre), 59 interactions (-33,71 %), 20 publications. Cohérent avec nos relevés. Taux d'interaction en baisse : environ 0,7 % des vues en novembre contre environ 2 % en octobre. Les vues montent, l'engagement baisse.
