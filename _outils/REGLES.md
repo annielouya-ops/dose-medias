@@ -164,3 +164,4 @@ Les vidéos face caméra du dimanche n'apparaissent toujours pas dans Metricool 
   21/12 premier-sujet-2027 (crème, Coulisses, VOTE 1 = ta rentrée de janvier sans te noyer / 2 = tes mails en 30 min par jour), 22/12 resolutions-qui-tiennent (marine, Juste dose).
 - Rotation après 14/12 marine et 15/12 sauge : crème, marine, sauge, crème, marine.
 - LE SUJET GAGNANT DU VOTE DU 21/12 DOIT SORTIR LA PREMIÈRE SEMAINE DE JANVIER (promis sur le visuel). Reste 4 publications en décembre pour 23-31/12.
+- 7/12 : Annie a validé. Les 5 posts (16-22/12) sont passés en programmé (draft false).
