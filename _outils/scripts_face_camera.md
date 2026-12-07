@@ -115,3 +115,14 @@ Rappel : 2 vidéos de réserve déjà tournées le 23/11 (« Ton dernier rendez-
 - Accroche : « "Je décrocherai à Noël." Tu te l'étais déjà promis l'an dernier ? »
 - Corps : « Décrocher, ça ne s'improvise pas le 24 au soir. Cette semaine, choisis qui répond à ta place et préviens tes clients. Sinon, ton ordi part en vacances avec toi. »
 - Fin : « Cette année, ton ordi reste à la maison ? Oui ou non. »
+
+## Semaine 10 — à tourner d'ici samedi 19/12, publier dimanche 20/12 (rédigés le 7/12)
+### Dim 20 · 10 h · Énergie du dirigeant — « L'autre liste »
+- Accroche : « Avant de faire la liste de ce qui n'a pas marché cette année, fais l'autre liste. »
+- Corps : « Trois choses qui ont avancé dans ta boîte en 2026. Un client, une décision, une personne qui t'a rejoint. Écris-les. Ton année n'a pas été que "pas assez". »
+- Fin : « Tu fais ta liste ce soir ? Oui ou non. »
+
+### Dim 20 · 18 h · Juste dose — « Le mail à écrire avant Noël »
+- Accroche : « Le mail le plus utile de ta semaine, tu ne l'as pas encore écrit. »
+- Corps : « Ton message d'absence. Tes dates, qui contacter en cas d'urgence, quand tu reviens. Écris-le maintenant : tes clients préfèrent savoir que deviner. »
+- Fin : « Ton message d'absence est prêt ? Oui ou non. »

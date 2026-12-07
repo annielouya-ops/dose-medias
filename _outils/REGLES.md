@@ -147,3 +147,20 @@ vote du 11/11 (408 vues, 0 J'aime, 0 commentaire).
 - Rotation après 7/12 sauge et 8/12 crème : marine, sauge, crème, marine, sauge.
 - SI L'OPTION 2 GAGNE LE VOTE DU 3/12 : échanger les dates de 10/12 et 15/12 (deux sauges, la rotation tient) et adapter les légendes (« Le sujet du vote de jeudi dernier » / « L'autre sujet du vote »).
 - 1er/12 : Annie a validé. Les 5 posts (9-15/12) sont passés en programmé (draft false).
+
+## Retour d'expérience semaine 8 (30 novembre - 6 décembre) — bilan du 7 décembre
+Publiés (Metricool, statut « Published ») : 4 carrousels à 18 h, du 1er au 4/12 (tete-qui-tourne-le-soir, decembre-sur-la-reserve, vote-sujet-de-decembre, methode-pomodoro). 0 échec.
+Semaine : 2 019 vues (505 par post, contre 422 en semaine 7), 15 J'aime, 0 partage, 0 commentaire. Abonnés : 10 (inchangé depuis le 23/11, 0 gagné). Portée et taux de visionnage toujours vides.
+Meilleurs : vote du 3/12 (717 vues, 2e meilleur score du compte, mais 0 J'aime et 0 commentaire), « Ta tête tourne encore à minuit ? » (453, 8 J'aime), « Pomodoro en 4 étapes » (433, 7 J'aime).
+Pire : « Tu attaques décembre sur la réserve ? » (416, 0 J'aime). 27/11 « Imposteur » finalement remonté : 379 vues, 0 J'aime.
+Vote du 3/12 : aucun commentaire, donc pas de gagnant ; l'option 1 (téléphone le soir) sort le 10/12 comme prévu, l'option 2 le 15/12.
+Les vidéos face caméra du dimanche n'apparaissent toujours pas dans Metricool (aucune vidéo dans les statistiques TikTok).
+- Leçon : les vues montent (505 par post) mais l'audience ne s'abonne pas et ne commente pas (0 commentaire, 0 abonné en 2 semaines). Le format « vote / sujet choisi » attire
+  le plus de vues : on le garde (21/12), avec les méthodes nommées et le sommeil/soirée qui font le plus de J'aime. L'objectif de 5 000 abonnés fin décembre est hors d'atteinte.
+
+## Lot du 7 décembre — planning 16-22/12 (forfait gratuit : 11 posts déjà programmés en décembre, 16/20 avec ce lot)
+- NB : la consigne programmée demande 12 carrousels (10 h et 18 h) ; la décision du 1er/11 (forfait gratuit, 20 publications par mois) prime, sinon les posts échouent dès le 21e.
+- Brouillons : 16/12 je-me-reposerai-en-janvier (crème, Dose de réalité), 17/12 mange-ta-grenouille (marine, Juste dose), 18/12 feter-tes-victoires (sauge, Énergie),
+  21/12 premier-sujet-2027 (crème, Coulisses, VOTE 1 = ta rentrée de janvier sans te noyer / 2 = tes mails en 30 min par jour), 22/12 resolutions-qui-tiennent (marine, Juste dose).
+- Rotation après 14/12 marine et 15/12 sauge : crème, marine, sauge, crème, marine.
+- LE SUJET GAGNANT DU VOTE DU 21/12 DOIT SORTIR LA PREMIÈRE SEMAINE DE JANVIER (promis sur le visuel). Reste 4 publications en décembre pour 23-31/12.
