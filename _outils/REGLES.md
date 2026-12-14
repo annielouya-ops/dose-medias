@@ -166,3 +166,23 @@ Les vidéos face caméra du dimanche n'apparaissent toujours pas dans Metricool 
 - LE SUJET GAGNANT DU VOTE DU 21/12 DOIT SORTIR LA PREMIÈRE SEMAINE DE JANVIER (promis sur le visuel). Reste 4 publications en décembre pour 23-31/12.
 - 7/12 : Annie a validé. Les 5 posts (16-22/12) sont passés en programmé (draft false).
 - Résumé mensuel Metricool de novembre (e-mail du 3/12, transmis par Annie le 7/12) : 10 abonnés (+42,86 %, soit +3), 8 678 impressions (+85,74 % sur octobre), 59 interactions (-33,71 %), 20 publications. Cohérent avec nos relevés. Taux d'interaction en baisse : environ 0,7 % des vues en novembre contre environ 2 % en octobre. Les vues montent, l'engagement baisse.
+
+## Retour d'expérience semaine 9 (7-13 décembre) — bilan du 14 décembre
+Publiés (Metricool, statut « Published ») : 5 carrousels à 18 h, du 7 au 11/12 (bilan-2026-en-4-questions, stress-ca-motive, vrai-patron-ne-decroche-jamais,
+telephone-le-soir, 3-indices). 0 échec. + 1 vidéo face caméra publiée par Annie le mer. 9/12 vers 17 h 48 (« Et si tu n'avais pas besoin d'en faire plus ? ») :
+PREMIÈRE vidéo face caméra visible dans Metricool.
+Carrousels : 1 967 vues (393 par post, contre 505 en semaine 8), 11 J'aime, 1 partage, 0 commentaire. Avec la vidéo : 2 332 vues, 16 J'aime, 5 partages, 0 commentaire.
+Abonnés : 10 → 11 (+1, le 7/12). Portée et taux de visionnage toujours vides (compte personnel).
+Meilleurs : « Un vrai patron ne décroche jamais ? » (443 vues, 3 J'aime), « Ton téléphone, le soir » (409, 4 J'aime, 1 partage), vidéo face caméra du 9/12 (365 vues, 5 J'aime, 4 partages :
+meilleur engagement de la semaine). Pires : « Le stress, ça motive ? » (367, 2 J'aime), « Ton bilan 2026 » (370, 2 J'aime), « 3 indices » (378, 0 J'aime).
+TRAÎNE LONGUE : « Pomodoro en 4 étapes » passe de 433 à 1 072 vues (record du compte, 10 J'aime) et le vote du 3/12 de 717 à 988. Les méthodes nommées continuent à circuler.
+CTA binaires : toujours 0 commentaire sur les carrousels (1 seul commentaire dans le mois, sur aucun de ces posts).
+- Leçon : les méthodes nommées gagnent dans la durée (Pomodoro) ; le face caméra d'Annie fait plus d'interactions que n'importe quel carrousel de la semaine (4 partages contre 1).
+  Les coulisses « teasing » sans contenu utile (3 indices) font 0 J'aime : les réserver aux vrais temps forts. Objectif 5 000 hors d'atteinte (11 abonnés).
+
+## Lot du 14 décembre — planning 23-30/12 (forfait gratuit : 16 posts déjà programmés en décembre, 20/20 avec ce lot)
+- NB : la consigne programmée demande 12 carrousels (10 h et 18 h) ; la décision du 1er/11 (forfait gratuit, 20 publications par mois) prime.
+- Brouillons : 23/12 tenir-au-mental (sauge, Énergie), 28/12 personne-ne-peut-me-remplacer (crème, Dose de réalité), 29/12 methode-ivy-lee (marine, Juste dose),
+  30/12 client-qui-te-coute (sauge, Juste dose). Rien le 24, 25 et 31/12 (fêtes, quota atteint).
+- Rotation après 21/12 crème et 22/12 marine : sauge, crème, marine, sauge.
+- Prochain lot (21/12) : janvier, quota remis à zéro. Le sujet gagnant du vote du 21/12 doit sortir la première semaine de janvier.
