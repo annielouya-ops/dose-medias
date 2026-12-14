@@ -126,3 +126,15 @@ Rappel : 2 vidéos de réserve déjà tournées le 23/11 (« Ton dernier rendez-
 - Accroche : « Le mail le plus utile de ta semaine, tu ne l'as pas encore écrit. »
 - Corps : « Ton message d'absence. Tes dates, qui contacter en cas d'urgence, quand tu reviens. Écris-le maintenant : tes clients préfèrent savoir que deviner. »
 - Fin : « Ton message d'absence est prêt ? Oui ou non. »
+
+## Semaine 11 — à tourner d'ici samedi 26/12, publier dimanche 27/12 (rédigés le 14/12)
+Rappel : la vidéo du 9/12 « Et si tu n'avais pas besoin d'en faire plus ? » a fait le plus d'interactions de la semaine (5 J'aime, 4 partages).
+### Dim 27 · 10 h · Énergie du dirigeant — « La semaine creuse »
+- Accroche : « Entre Noël et le Nouvel An, tout le monde ralentit. Même tes clients. »
+- Corps : « Alors n'en profite pas pour rattraper tes mails. Offre-toi une journée entière sans écran de travail. Une seule, c'est déjà une bonne dose. »
+- Fin : « Tu t'en accordes une cette semaine ? Oui ou non. »
+
+### Dim 27 · 18 h · Juste dose — « Ta reprise en 5 minutes »
+- Accroche : « Ta rentrée de janvier se joue maintenant, en 5 minutes. »
+- Corps : « Avant de fermer ton ordi pour le Nouvel An, écris les 3 choses que tu feras en premier à la reprise. Rien d'autre. Le jour J, tu suis la liste. Et si tu veux la méthode complète, vote sous le post du 21 décembre. »
+- Fin : « Tu l'écris ce soir ? Oui ou non. »
