@@ -176,7 +176,7 @@ Abonnés : 10 → 11 (+1, le 7/12). Portée et taux de visionnage toujours vides
 Meilleurs : « Un vrai patron ne décroche jamais ? » (443 vues, 3 J'aime), « Ton téléphone, le soir » (409, 4 J'aime, 1 partage), vidéo face caméra du 9/12 (365 vues, 5 J'aime, 4 partages :
 meilleur engagement de la semaine). Pires : « Le stress, ça motive ? » (367, 2 J'aime), « Ton bilan 2026 » (370, 2 J'aime), « 3 indices » (378, 0 J'aime).
 TRAÎNE LONGUE : « Pomodoro en 4 étapes » passe de 433 à 1 072 vues (record du compte, 10 J'aime) et le vote du 3/12 de 717 à 988. Les méthodes nommées continuent à circuler.
-CTA binaires : toujours 0 commentaire sur les carrousels (1 seul commentaire dans le mois, sur aucun de ces posts).
+CTA binaires : 0 commentaire sur les 9 carrousels de décembre et sur la vidéo du 9/12.
 - Leçon : les méthodes nommées gagnent dans la durée (Pomodoro) ; le face caméra d'Annie fait plus d'interactions que n'importe quel carrousel de la semaine (4 partages contre 1).
   Les coulisses « teasing » sans contenu utile (3 indices) font 0 J'aime : les réserver aux vrais temps forts. Objectif 5 000 hors d'atteinte (11 abonnés).
 
