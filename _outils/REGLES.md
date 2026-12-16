@@ -186,3 +186,4 @@ CTA binaires : 0 commentaire sur les 9 carrousels de décembre et sur la vidéo 
   30/12 client-qui-te-coute (sauge, Juste dose). Rien le 24, 25 et 31/12 (fêtes, quota atteint).
 - Rotation après 21/12 crème et 22/12 marine : sauge, crème, marine, sauge.
 - Prochain lot (21/12) : janvier, quota remis à zéro. Le sujet gagnant du vote du 21/12 doit sortir la première semaine de janvier.
+- 16/12 : Annie a validé. Les 4 posts (23-30/12) sont passés en programmé (draft false). Décembre : 20/20 publications programmées.
