@@ -210,3 +210,4 @@ CTA binaires : toujours 0 commentaire (5e semaine de suite sur les carrousels). 
 - Brouillons Metricool créés le 21/12 (draft true) : TikTok 478289566, 478289601, 478289637, 478289659, 478289703 ; Instagram 478290421, 478290452, 478290473, 478290507, 478290536 (4 au 8/01, 18 h).
 - AKLK (marque Metricool 8970705 « Journal d'une entrepreneuse », TikTok + Instagram aklk.consulting) : aucune vidéo prévue du 22 au 28/12 (scripts à partir du mar. 5/01) ;
   dossier Drive « TikTok AKLK - vidéos à publier » vide au 21/12. Déjà programmés par Annie, Instagram seul : reels 28/12, 4/01, 8/01, 11/01 à 12 h, carrousel 21/12 à 12 h.
+- 21/12 : Annie a validé. Les 10 posts (4-8/01, TikTok + Instagram) sont passés en programmé (draft false).
