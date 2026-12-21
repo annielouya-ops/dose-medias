@@ -207,3 +207,6 @@ CTA binaires : toujours 0 commentaire (5e semaine de suite sur les carrousels). 
 - Rotation après 28/12 crème, 29/12 marine, 30/12 sauge : crème, marine, sauge, crème, marine.
 - Vote du 21/12 : les deux options sortent la première semaine (promesse tenue quel que soit le gagnant). Si l'option 2 gagne, échanger 4/01 et 7/01 (deux crèmes).
 - Rendu Instagram : _outils/render_ig.py (1080x1350, mêmes specs que render.py, tailles réduites).
+- Brouillons Metricool créés le 21/12 (draft true) : TikTok 478289566, 478289601, 478289637, 478289659, 478289703 ; Instagram 478290421, 478290452, 478290473, 478290507, 478290536 (4 au 8/01, 18 h).
+- AKLK (marque Metricool 8970705 « Journal d'une entrepreneuse », TikTok + Instagram aklk.consulting) : aucune vidéo prévue du 22 au 28/12 (scripts à partir du mar. 5/01) ;
+  dossier Drive « TikTok AKLK - vidéos à publier » vide au 21/12. Déjà programmés par Annie, Instagram seul : reels 28/12, 4/01, 8/01, 11/01 à 12 h, carrousel 21/12 à 12 h.
