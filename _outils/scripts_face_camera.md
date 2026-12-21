@@ -138,3 +138,14 @@ Rappel : la vidéo du 9/12 « Et si tu n'avais pas besoin d'en faire plus ? » a
 - Accroche : « Ta rentrée de janvier se joue maintenant, en 5 minutes. »
 - Corps : « Avant de fermer ton ordi pour le Nouvel An, écris les 3 choses que tu feras en premier à la reprise. Rien d'autre. Le jour J, tu suis la liste. Et si tu veux la méthode complète, vote sous le post du 21 décembre. »
 - Fin : « Tu l'écris ce soir ? Oui ou non. »
+
+## Semaine 12 — à tourner d'ici samedi 2/01, publier dimanche 3/01 (rédigés le 21/12)
+### Dim 3 · 10 h · Dose de réalité — « Tout changer en janvier »
+- Accroche : « Nouvelle année, nouvelle vie, nouvelle boîte ? Respire. »
+- Corps : « Tu n'as pas besoin de tout changer le 4 janvier. Choisis une seule habitude à tenir toute l'année. Une seule. C'est ça, la juste dose. »
+- Fin : « Tu as déjà choisi la tienne ? Oui ou non. »
+
+### Dim 3 · 18 h · Coulisses (teasing) — « Le sujet que tu as choisi »
+- Accroche : « En décembre, je t'ai demandé de choisir le premier sujet de 2027. »
+- Corps : « Ta rentrée sans te noyer, ou tes mails en 30 minutes par jour. Les deux sortent cette semaine, à 18 h. Abonne-toi pour ne pas les rater. »
+- Fin : « Tu as besoin de quoi en premier : 1 ou 2 ? »

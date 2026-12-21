@@ -187,3 +187,23 @@ CTA binaires : 0 commentaire sur les 9 carrousels de décembre et sur la vidéo 
 - Rotation après 21/12 crème et 22/12 marine : sauge, crème, marine, sauge.
 - Prochain lot (21/12) : janvier, quota remis à zéro. Le sujet gagnant du vote du 21/12 doit sortir la première semaine de janvier.
 - 16/12 : Annie a validé. Les 4 posts (23-30/12) sont passés en programmé (draft false). Décembre : 20/20 publications programmées.
+
+## Retour d'expérience semaine 10 (14-20 décembre) — bilan du 21 décembre
+Publiés (Metricool, statut « Published ») : 5 carrousels à 18 h, du 14 au 18/12 (regle-1-3-5, ta-semaine-en-15-minutes, je-me-reposerai-en-janvier,
+mange-ta-grenouille, feter-tes-victoires). 0 échec. Instagram Dose : reprise lancée le 18/12 (1 ancien carrousel par jour à 12 h jusqu'au 1er/01, 3 publiés au 20/12).
+Aucune vidéo face caméra dans Metricool cette semaine (ni le 13/12, ni le 20/12) : à confirmer avec Annie.
+Carrousels : 1 982 vues (396 par post, contre 393 en semaine 9), 20 J'aime (contre 11), 3 partages, 0 commentaire. Abonnés : 11 (inchangé depuis le 7/12).
+Meilleurs : « La règle du 1-3-5 » (497 vues, 4 J'aime), « Mange ta grenouille » (477, 6 J'aime, 1 partage), « Tu oublies de fêter tes victoires ? » (453, 2 J'aime, 1 partage).
+Pires : « Ta semaine en 15 minutes » (192 vues : pire score depuis octobre, légende « L'autre sujet du vote »), « Je me reposerai en janvier ? » (363, mais 6 J'aime).
+CTA binaires : toujours 0 commentaire (5e semaine de suite sur les carrousels). Pomodoro reste le record du compte (1 072).
+- Leçon : les méthodes nommées restent en tête (1-3-5, grenouille) et les J'aime remontent (20, meilleure semaine de décembre). Présenter un post comme
+  « l'autre sujet du vote » (le perdant) l'enterre : ne plus jamais l'écrire en accroche. Objectif 5 000 abonnés fin décembre définitivement hors d'atteinte (11).
+
+## Lot du 21 décembre — planning 4-8/01/2027 (forfait gratuit : quota de janvier remis à zéro, 5/20 avec ce lot)
+- Rien de nouveau du 22 au 28/12 : la semaine est déjà programmée (22, 23, 28/12) et décembre est plein (20/20). Rien le 31/12 et le 1er/01 (fêtes).
+- Brouillons TikTok + Instagram (4:5, dossier ig/) à 18 h : 4/01 rentree-sans-te-noyer (crème, Coulisses/Juste dose, option 1 du vote du 21/12),
+  5/01 relancer-un-client (marine, Dose de réalité), 6/01 repris-trop-vite (sauge, Énergie), 7/01 mails-en-30-minutes (crème, Juste dose, option 2 du vote),
+  8/01 methode-3-3-3 (marine, Juste dose).
+- Rotation après 28/12 crème, 29/12 marine, 30/12 sauge : crème, marine, sauge, crème, marine.
+- Vote du 21/12 : les deux options sortent la première semaine (promesse tenue quel que soit le gagnant). Si l'option 2 gagne, échanger 4/01 et 7/01 (deux crèmes).
+- Rendu Instagram : _outils/render_ig.py (1080x1350, mêmes specs que render.py, tailles réduites).
