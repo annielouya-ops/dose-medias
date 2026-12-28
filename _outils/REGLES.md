@@ -218,7 +218,7 @@ Instagram Dose : reprise quotidienne à 12 h, 7 publiés du 21 au 27/12. Aucune 
 Carrousels : 1 439 vues (480 par post, contre 396 en semaine 10), 9 J'aime, 2 partages, 0 commentaire. Abonnés : 11 (inchangé depuis le 7/12, 0 gagné en 3 semaines).
 Meilleurs : « Tu tiens au mental, pas à l'énergie ? » (507 vues, 3 J'aime), vote du 21/12 (477, 0 J'aime, 1 partage), « Tes résolutions 2027 qui tiennent » (455, 6 J'aime, 1 partage). Écart faible : les 3 posts entre 455 et 507.
 Vote du 21/12 : 0 commentaire, pas de gagnant ; les deux options sortent comme prévu (4/01 et 7/01). CTA binaires : 0 commentaire, 6e semaine de suite.
-Pomodoro reste le record (1 078 vues). Décembre (20 carrousels TikTok) : environ 9 500 vues, environ 100 J'aime, 0 commentaire sur les carrousels, +1 abonné (10 -> 11).
+Pomodoro reste le record (1 078 vues). Décembre (17 carrousels TikTok publiés du 1er au 23/12) : 8 347 vues (491 par post), 58 J'aime, 6 partages, 0 commentaire, +1 abonné (10 -> 11).
 - Leçon : la check-list « 4 signes que… » et l'idée reçue chiffrée restent les plus vues ; les J'aime suivent les sujets « utiles tout de suite » (résolutions, méthodes). Les vues par post montent
   (480) mais rien ne convertit en abonnés ni en commentaires : le levier n'est plus le sujet, c'est le format (face caméra d'Annie, réponses aux commentaires, appel à l'abonnement plus concret).
 - AUTOPUBLISH (règle du 28/12) : la vidéo AKLK du 23/12 était en autoPublish false et n'est jamais sortie. Vérifié le 28/12 : tous les posts Dose et AKLK à venir sont en autoPublish true.
