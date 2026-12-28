@@ -211,3 +211,26 @@ CTA binaires : toujours 0 commentaire (5e semaine de suite sur les carrousels). 
 - AKLK (marque Metricool 8970705 « Journal d'une entrepreneuse », TikTok + Instagram aklk.consulting) : aucune vidéo prévue du 22 au 28/12 (scripts à partir du mar. 5/01) ;
   dossier Drive « TikTok AKLK - vidéos à publier » vide au 21/12. Déjà programmés par Annie, Instagram seul : reels 28/12, 4/01, 8/01, 11/01 à 12 h, carrousel 21/12 à 12 h.
 - 21/12 : Annie a validé. Les 10 posts (4-8/01, TikTok + Instagram) sont passés en programmé (draft false).
+
+## Retour d'expérience semaine 11 (21-27 décembre) — bilan du 28 décembre
+Publiés (Metricool, statut « Published ») : 3 carrousels TikTok à 18 h (21/12 premier-sujet-2027, 22/12 resolutions-qui-tiennent, 23/12 tenir-au-mental), rien du 24 au 27/12 (fêtes, prévu). 0 échec.
+Instagram Dose : reprise quotidienne à 12 h, 7 publiés du 21 au 27/12. Aucune vidéo face caméra Dose dans Metricool (ni le 20/12, ni le 27/12).
+Carrousels : 1 439 vues (480 par post, contre 396 en semaine 10), 9 J'aime, 2 partages, 0 commentaire. Abonnés : 11 (inchangé depuis le 7/12, 0 gagné en 3 semaines).
+Meilleurs : « Tu tiens au mental, pas à l'énergie ? » (507 vues, 3 J'aime), vote du 21/12 (477, 0 J'aime, 1 partage), « Tes résolutions 2027 qui tiennent » (455, 6 J'aime, 1 partage). Écart faible : les 3 posts entre 455 et 507.
+Vote du 21/12 : 0 commentaire, pas de gagnant ; les deux options sortent comme prévu (4/01 et 7/01). CTA binaires : 0 commentaire, 6e semaine de suite.
+Pomodoro reste le record (1 078 vues). Décembre (20 carrousels TikTok) : environ 9 500 vues, environ 100 J'aime, 0 commentaire sur les carrousels, +1 abonné (10 -> 11).
+- Leçon : la check-list « 4 signes que… » et l'idée reçue chiffrée restent les plus vues ; les J'aime suivent les sujets « utiles tout de suite » (résolutions, méthodes). Les vues par post montent
+  (480) mais rien ne convertit en abonnés ni en commentaires : le levier n'est plus le sujet, c'est le format (face caméra d'Annie, réponses aux commentaires, appel à l'abonnement plus concret).
+- AUTOPUBLISH (règle du 28/12) : la vidéo AKLK du 23/12 était en autoPublish false et n'est jamais sortie. Vérifié le 28/12 : tous les posts Dose et AKLK à venir sont en autoPublish true.
+- FORFAIT : 34 publications Dose sorties en décembre (20 TikTok + 14 Instagram) sans échec, et 2 marques actives : la limite de 20 par mois ne semble plus s'appliquer. À confirmer par Annie
+  avant de revenir à 2 carrousels par jour (10 h et 18 h).
+
+## Lot du 28 décembre — planning 11-15/01/2027 (rythme validé : 1 carrousel par jour, lundi-vendredi 18 h ; janvier : 10 TikTok avec ce lot)
+- La semaine du 29/12 au 4/01 était déjà programmée (29, 30/12, 4/01 ; rien le 31/12 et le 1er/01). Ce lot prépare la semaine suivante.
+- Brouillons TikTok + Instagram (4:5) à 18 h : 11/01 decider-a-bout-de-batterie (sauge, Énergie), 12/01 deborde-donc-important (crème, Dose de réalité),
+  13/01 time-blocking (marine, Juste dose), 14/01 regle-10-10-10 (sauge, Juste dose), 15/01 vote-sujet-de-janvier (crème, Coulisses, VOTE 1 = dire non à un client sans le perdre / 2 = ta pause de midi, la vraie).
+- Rotation après 7/01 crème et 8/01 marine : sauge, crème, marine, sauge, crème.
+- LE GAGNANT DU VOTE DU 15/01 SORT LA SEMAINE DU 18/01 (promis sur le visuel). Le perdant sort plus tard, sans jamais l'appeler « l'autre sujet du vote ».
+- Brouillons Metricool créés le 28/12 (draft true, autoPublish true) : TikTok 489726672, 489726727, 489726782, 489726838, 489726884 ; Instagram 489726702, 489726756, 489726813, 489726858, 489726912.
+- AKLK : rien à créer du 29/12 au 4/01. Déjà programmés par Annie (autoPublish true) : « Escapade toulonnaise » 29/12 12 h (TikTok + Instagram), « Je reste focus » 31/12 12 h (TikTok + Instagram, reprise de la vidéo du 23/12), reel Instagram 4/01 12 h. Scripts 1 à 4 à partir du 5/01 (tournage du 30/12).
+- Dose face caméra du dim. 3/01 10 h : « Tout changer en janvier » ; dossier Drive DOSE vide au 28/12.
